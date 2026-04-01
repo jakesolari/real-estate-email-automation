@@ -1,5 +1,8 @@
 # real-estate-email-automation
 AI-driven email outreach workflow for real estate lead capture and personalized sequencing
+## Demo
+🎥 [Watch the workflow demo](https://drive.google.com/file/d/10H0C2Zkn6ywgkrBcueIMwloMg27UaswY/view?usp=drive_link)
+
 # Real Estate Email Automation Workflow
 
 ## Overview
