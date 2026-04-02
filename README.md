@@ -24,7 +24,3 @@ An AI-driven email outreach system designed to automate and personalize lead com
 - Enabled scalable personalized outreach without additional headcount
 - Improved message relevance by matching copy to lead intent and stage
 
-## Files
-- `email_templates/` — Outreach email sequences by lead segment
-- `segmentation_logic/` — Lead routing criteria and decision flow
-- `prompts/` — AI prompts used to generate and refine email copy
